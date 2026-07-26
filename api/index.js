@@ -36,7 +36,7 @@ export default async function handler(req, res) {
     const category = artwork.category || 'Karya';
     
     // deskripsi buat di WA
-    const description = artwork.description || `Lihat karya ${category} dari ${author} di Galeri Portofolio XI DKV 2025.`;
+    const description = artwork.description || `Lihat karya ${category} dari ${author} di Portofolio XI DKV 2025.`;
 
     // Generate HTML Mentah buat bot WA
     const html = `
